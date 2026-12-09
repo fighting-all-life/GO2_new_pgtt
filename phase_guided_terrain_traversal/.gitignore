@@ -1,0 +1,12 @@
+__pycache__/
+**/__pycache__/
+checks_stairs/
+plots/
+# policy*
+log
+build
+install
+my_bag
+plotting
+.vscode
+Dockerfile.train

@@ -1,0 +1,9 @@
+heightmap_node:
+  ros__parameters:
+    input: /filtered_elevation_map
+    output: /elevation_heightmap
+    layer: output
+    num_heightscans: 11
+    num_widthscans: 9
+    dist_x: 0.1
+    dist_y: 0.1

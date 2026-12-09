@@ -1,0 +1,13 @@
+checkpoint_level,rise_cm,result,sim_s,max_x_m
+03,0,passed,5.979,3.451
+03,7,passed,10.709,3.452
+03,13,tilted>60deg,8.154,0.852
+03,20,timeout,12.004,2.514
+13,0,passed,5.969,3.452
+13,7,passed,5.429,3.452
+13,13,timeout,12.004,1.703
+13,20,timeout,12.004,0.756
+20,0,passed,5.864,3.45
+20,7,tilted>60deg,5.299,1.132
+20,13,timeout,12.004,0.947
+20,20,timeout,12.004,0.885

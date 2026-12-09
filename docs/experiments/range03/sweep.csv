@@ -1,0 +1,17 @@
+rise_cm,sagittal_gain,result,time_s,peak_x
+13,0.75,timeout,12.004,0.882
+13,1.0,tilted>60deg,8.154,0.852
+13,1.25,tilted>60deg,5.339,1.079
+13,1.5,tilted>60deg,6.104,1.167
+13,1.75,tilted>60deg,5.429,1.684
+13,2.0,tilted>60deg,5.769,1.49
+13,2.5,tilted>60deg,7.889,1.125
+13,3.0,tilted>60deg,3.479,0.738
+20,0.75,timeout,12.004,0.813
+20,1.0,timeout,12.004,2.514
+20,1.25,timeout,12.004,0.682
+20,1.5,timeout,12.004,0.739
+20,1.75,timeout,12.004,0.794
+20,2.0,tilted>60deg,3.319,0.763
+20,2.5,tilted>60deg,2.869,1.146
+20,3.0,tilted>60deg,1.849,0.766

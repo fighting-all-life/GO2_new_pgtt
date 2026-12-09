@@ -1,0 +1,5 @@
+policy,rise_cm,result,FR_step2_frames,FL_step2_frames
+quadrant_ft13,7,passed,1,0
+quadrant_ft13,13,timeout,17,43
+swing_path_ft13,7,passed,1,0
+swing_path_ft13,13,timeout,57,26

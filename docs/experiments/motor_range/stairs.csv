@@ -1,0 +1,5 @@
+rise_cm,result,sim_s,max_x_m
+0,passed,5.884,3.451
+7,passed,5.449,3.453
+13,passed,8.829,3.453
+20,timeout,12.004,1.045

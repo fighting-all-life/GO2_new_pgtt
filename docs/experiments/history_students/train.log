@@ -1,0 +1,7 @@
+training and validation control frames 39523 7451
+s531_e1 parameters 81076 validation MSE 0.01862623170018196
+s531_e3 parameters 88599 validation MSE 0.018269754946231842
+s532_e1 parameters 81076 validation MSE 0.018585534766316414
+s532_e3 parameters 88599 validation MSE 0.018477942794561386
+s533_e1 parameters 81076 validation MSE 0.018869327381253242
+s533_e3 parameters 88599 validation MSE 0.01844981499016285

@@ -1,0 +1,79 @@
+Tue Dec  8 23:23:00 2026       
++-----------------------------------------------------------------------------+
+| NVIDIA-SMI 525.147.05   Driver Version: 525.147.05   CUDA Version: 12.0     |
+|-------------------------------+----------------------+----------------------+
+| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                               |                      |               MIG M. |
+|===============================+======================+======================|
+|   0  NVIDIA A800-SXM...  On   | 00000000:20:00.0 Off |                    0 |
+| N/A   28C    P0    67W / 400W |  51461MiB / 81920MiB |      0%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   1  NVIDIA A800-SXM...  On   | 00000000:26:00.0 Off |                    0 |
+| N/A   55C    P0   410W / 400W |  71093MiB / 81920MiB |    100%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   2  NVIDIA A800-SXM...  On   | 00000000:50:00.0 Off |                    0 |
+| N/A   46C    P0   320W / 400W |  71931MiB / 81920MiB |     85%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   3  NVIDIA A800-SXM...  On   | 00000000:55:00.0 Off |                    0 |
+| N/A   27C    P0    64W / 400W |  28749MiB / 81920MiB |      0%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   4  NVIDIA A800-SXM...  On   | 00000000:8D:00.0 Off |                    0 |
+| N/A   28C    P0    66W / 400W |  52461MiB / 81920MiB |      0%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   5  NVIDIA A800-SXM...  On   | 00000000:92:00.0 Off |                    0 |
+| N/A   30C    P0    68W / 400W |  54075MiB / 81920MiB |      0%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   6  NVIDIA A800-SXM...  On   | 00000000:C9:00.0 Off |                    0 |
+| N/A   36C    P0    71W / 400W |  50125MiB / 81920MiB |      0%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   7  NVIDIA A800-SXM...  On   | 00000000:CF:00.0 Off |                    0 |
+| N/A   53C    P0   396W / 400W |  71833MiB / 81920MiB |     97%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+                                                                               
++-----------------------------------------------------------------------------+
+| Processes:                                                                  |
+|  GPU   GI   CI        PID   Type   Process name                  GPU Memory |
+|        ID   ID                                                   Usage      |
+|=============================================================================|
++-----------------------------------------------------------------------------+
+Checking that the installation succeeded:
+Installation successful.
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+114
+12
+/data/Neu/ZhangXingMing_2500963/Pgtt/phase_guided_terrain_traversal/checks_stairs/checkpoint_motor_range_ft13
+23.342676
+Lin vel 0.4908471
+ang vel 0.54055274
+22.737644
+Lin vel 0.48249286
+ang vel 0.5087558
+22.654673
+Lin vel 0.48035097
+ang vel 0.5268606
+26.957392
+Lin vel 0.5487131
+ang vel 0.61726195
+21.73321
+Lin vel 0.45075867
+ang vel 0.49697295
+24.85208
+Lin vel 0.49675992
+ang vel 0.5650646
+time to jit: 0:02:57.217648
+time to train: 0:05:36.705817
+rise_cm,result,sim_s,max_x_m
+0,passed,5.884,3.451
+7,passed,5.449,3.453
+13,passed,8.829,3.453
+20,timeout,12.004,1.045

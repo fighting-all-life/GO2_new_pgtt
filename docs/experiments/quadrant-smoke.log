@@ -1,0 +1,421 @@
+Looking in indexes: https://pypi.tuna.tsinghua.edu.cn/simple
+Requirement already satisfied: setuptools in /data/Neu/ZhangXingMing_2500963/conda-envs/pgtt-mjx/lib/python3.12/site-packages (84.2.1)
+Collecting jax==0.8.0 (from jax[cuda12]==0.8.0)
+  Downloading jax-0.8.0-py3-none-any.whl (2.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.9/2.9 MB 10.1 MB/s  0:00:00
+Collecting jaxlib==0.8.0 (from -r requirements.txt (line 2))
+  Downloading jaxlib-0.8.0-cp312-cp312-manylinux_2_27_x86_64.whl (79.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 79.7/79.7 MB 21.2 MB/s  0:00:03
+Collecting mujoco==3.3.7 (from -r requirements.txt (line 3))
+  Downloading mujoco-3.3.7-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (6.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.9/6.9 MB 20.0 MB/s  0:00:00
+Collecting mujoco-mjx==3.3.7 (from -r requirements.txt (line 4))
+  Downloading mujoco_mjx-3.3.7-py3-none-any.whl (7.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.0/7.0 MB 19.9 MB/s  0:00:00
+Collecting brax==0.13.0 (from -r requirements.txt (line 5))
+  Downloading brax-0.13.0-py3-none-any.whl (344 kB)
+Collecting playground==0.0.4 (from -r requirements.txt (line 6))
+  Downloading playground-0.0.4-py3-none-any.whl (14.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14.3/14.3 MB 17.3 MB/s  0:00:00
+Collecting numpy (from -r requirements.txt (line 7))
+  Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 19.2 MB/s  0:00:00
+Collecting matplotlib (from -r requirements.txt (line 8))
+  Downloading matplotlib-3.11.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (9.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 22.2 MB/s  0:00:00
+Collecting etils (from -r requirements.txt (line 9))
+  Downloading etils-1.15.0-py3-none-any.whl (177 kB)
+Collecting orbax (from -r requirements.txt (line 10))
+  Downloading orbax-0.1.9.tar.gz (1.6 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting ml-collections (from -r requirements.txt (line 11))
+  Downloading ml_collections-1.1.0-py3-none-any.whl (76 kB)
+Collecting opencv-python (from -r requirements.txt (line 13))
+  Downloading opencv_python-5.1.0.95-cp37-abi3-manylinux_2_28_x86_64.whl (79.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 79.2/79.2 MB 20.1 MB/s  0:00:03
+Collecting noise (from -r requirements.txt (line 14))
+  Downloading noise-1.2.2.zip (132 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting alive-progress (from -r requirements.txt (line 15))
+  Downloading alive_progress-3.3.0-py3-none-any.whl (78 kB)
+Collecting mediapy (from -r requirements.txt (line 16))
+  Downloading mediapy-1.2.7-py3-none-any.whl (28 kB)
+Collecting pillow (from -r requirements.txt (line 17))
+  Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 18.8 MB/s  0:00:00
+Collecting absl-py (from -r requirements.txt (line 18))
+  Downloading absl_py-2.5.1-py3-none-any.whl (137 kB)
+Collecting pyyaml (from -r requirements.txt (line 19))
+  Downloading pyyaml-6.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (849 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 849.2/849.2 kB 19.3 MB/s  0:00:00
+Collecting typing-extensions (from -r requirements.txt (line 20))
+  Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Collecting ml_dtypes>=0.5.0 (from jax==0.8.0->jax[cuda12]==0.8.0)
+  Downloading ml_dtypes-0.7.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (463 kB)
+Collecting opt_einsum (from jax==0.8.0->jax[cuda12]==0.8.0)
+  Downloading opt_einsum-3.4.0-py3-none-any.whl (71 kB)
+Collecting scipy>=1.13 (from jax==0.8.0->jax[cuda12]==0.8.0)
+  Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 21.5 MB/s  0:00:01
+Collecting glfw (from mujoco==3.3.7->-r requirements.txt (line 3))
+  Downloading glfw-2.11.0-py2.py3-none-manylinux_2_28_x86_64.whl (248 kB)
+Collecting pyopengl (from mujoco==3.3.7->-r requirements.txt (line 3))
+  Downloading pyopengl-3.1.10-py3-none-any.whl (3.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 20.9 MB/s  0:00:00
+Collecting trimesh (from mujoco-mjx==3.3.7->-r requirements.txt (line 4))
+  Downloading trimesh-5.2.2-py3-none-any.whl (755 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 755.4/755.4 kB 17.6 MB/s  0:00:00
+Collecting flask (from brax==0.13.0->-r requirements.txt (line 5))
+  Downloading flask-3.1.3-py3-none-any.whl (103 kB)
+Collecting flask-cors (from brax==0.13.0->-r requirements.txt (line 5))
+  Downloading flask_cors-6.0.5-py3-none-any.whl (16 kB)
+Collecting flax (from brax==0.13.0->-r requirements.txt (line 5))
+  Downloading flax-0.12.12-py3-none-any.whl (533 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 533.9/533.9 kB 18.7 MB/s  0:00:00
+Collecting jaxopt (from brax==0.13.0->-r requirements.txt (line 5))
+  Downloading jaxopt-0.8.5-py3-none-any.whl (172 kB)
+Collecting jinja2 (from brax==0.13.0->-r requirements.txt (line 5))
+  Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Collecting optax (from brax==0.13.0->-r requirements.txt (line 5))
+  Downloading optax-0.2.9-py3-none-any.whl (416 kB)
+Collecting orbax-checkpoint>=0.11.22 (from brax==0.13.0->-r requirements.txt (line 5))
+  Downloading orbax_checkpoint-0.12.13-py3-none-any.whl (1.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 5.1 MB/s  0:00:00
+Collecting tensorboardx (from brax==0.13.0->-r requirements.txt (line 5))
+  Downloading tensorboardx-2.6.5-py3-none-any.whl (87 kB)
+Collecting lxml (from playground==0.0.4->-r requirements.txt (line 6))
+  Downloading lxml-6.2.1-cp312-cp312-manylinux_2_26_x86_64.manylinux_2_28_x86_64.whl (5.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.3/5.3 MB 1.3 MB/s  0:00:04
+Collecting tqdm (from playground==0.0.4->-r requirements.txt (line 6))
+  Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+Collecting jax-cuda12-plugin<=0.8.0,>=0.8.0 (from jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading jax_cuda12_plugin-0.8.0-cp312-cp312-manylinux_2_27_x86_64.whl (5.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.5/5.5 MB 2.3 MB/s  0:00:02
+Collecting jax-cuda12-pjrt==0.8.0 (from jax-cuda12-plugin<=0.8.0,>=0.8.0->jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading jax_cuda12_pjrt-0.8.0-py3-none-manylinux_2_27_x86_64.whl (146.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 146.9/146.9 MB 11.2 MB/s  0:00:13
+Collecting nvidia-cublas-cu12>=12.1.3.1 (from jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading nvidia_cublas_cu12-12.9.3.13-py3-none-manylinux_2_27_x86_64.whl (581.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 581.2/581.2 MB 21.1 MB/s  0:00:28
+Collecting nvidia-cuda-cupti-cu12>=12.1.105 (from jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading nvidia_cuda_cupti_cu12-12.9.79-py3-none-manylinux_2_25_x86_64.whl (10.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.8/10.8 MB 21.5 MB/s  0:00:00
+Collecting nvidia-cuda-nvcc-cu12>=12.6.85 (from jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading nvidia_cuda_nvcc_cu12-12.9.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (40.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.5/40.5 MB 18.5 MB/s  0:00:02
+Collecting nvidia-cuda-runtime-cu12>=12.1.105 (from jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading nvidia_cuda_runtime_cu12-12.9.79-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (3.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.5/3.5 MB 20.8 MB/s  0:00:00
+Collecting nvidia-cudnn-cu12<10.0,>=9.8 (from jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading nvidia_cudnn_cu12-9.29.0.40-py3-none-manylinux_2_27_x86_64.whl (722.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 722.4/722.4 MB 20.5 MB/s  0:00:33
+Collecting nvidia-cufft-cu12>=11.0.2.54 (from jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading nvidia_cufft_cu12-11.4.1.4-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (200.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 200.9/200.9 MB 17.7 MB/s  0:00:11
+Collecting nvidia-cusolver-cu12>=11.4.5.107 (from jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading nvidia_cusolver_cu12-11.7.5.82-py3-none-manylinux_2_27_x86_64.whl (338.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 338.1/338.1 MB 18.6 MB/s  0:00:17
+Collecting nvidia-cusparse-cu12>=12.1.0.106 (from jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading nvidia_cusparse_cu12-12.5.10.65-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (366.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 366.5/366.5 MB 21.9 MB/s  0:00:16
+Collecting nvidia-nccl-cu12>=2.18.1 (from jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading nvidia_nccl_cu12-2.32.7-py3-none-manylinux_2_27_x86_64.whl (336.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 336.6/336.6 MB 22.0 MB/s  0:00:15
+Collecting nvidia-nvjitlink-cu12>=12.1.105 (from jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading nvidia_nvjitlink_cu12-12.9.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (39.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 39.7/39.7 MB 23.0 MB/s  0:00:01
+Collecting nvidia-cuda-nvrtc-cu12>=12.1.55 (from jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading nvidia_cuda_nvrtc_cu12-12.9.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (89.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 89.6/89.6 MB 21.4 MB/s  0:00:04
+Collecting nvidia-nvshmem-cu12>=3.2.5 (from jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading nvidia_nvshmem_cu12-3.8.0-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (280.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 280.8/280.8 MB 19.6 MB/s  0:00:14
+Collecting contourpy>=1.0.1 (from matplotlib->-r requirements.txt (line 8))
+  Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (383 kB)
+Collecting cycler>=0.10 (from matplotlib->-r requirements.txt (line 8))
+  Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Collecting fonttools>=4.28.2 (from matplotlib->-r requirements.txt (line 8))
+  Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 20.5 MB/s  0:00:00
+Collecting kiwisolver>=1.3.1 (from matplotlib->-r requirements.txt (line 8))
+  Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 21.4 MB/s  0:00:00
+Requirement already satisfied: packaging>=20.0 in /data/Neu/ZhangXingMing_2500963/conda-envs/pgtt-mjx/lib/python3.12/site-packages (from matplotlib->-r requirements.txt (line 8)) (26.3)
+Collecting pyparsing>=3 (from matplotlib->-r requirements.txt (line 8))
+  Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Collecting python-dateutil>=2.7 (from matplotlib->-r requirements.txt (line 8))
+  Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Collecting about-time==4.2.1 (from alive-progress->-r requirements.txt (line 15))
+  Downloading about_time-4.2.1-py3-none-any.whl (13 kB)
+Collecting graphemeu==0.7.2 (from alive-progress->-r requirements.txt (line 15))
+  Downloading graphemeu-0.7.2-py3-none-any.whl (22 kB)
+Collecting ipython (from mediapy->-r requirements.txt (line 16))
+  Downloading ipython-9.19.1-py3-none-any.whl (649 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 649.9/649.9 kB 19.7 MB/s  0:00:00
+Collecting nvidia-cuda-cccl-cu12 (from nvidia-nvshmem-cu12>=3.2.5->jax-cuda12-plugin[with-cuda]<=0.8.0,>=0.8.0; extra == "cuda12"->jax[cuda12]==0.8.0)
+  Downloading nvidia_cuda_cccl_cu12-12.9.27-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (3.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 18.4 MB/s  0:00:00
+Collecting msgpack (from orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading msgpack-1.2.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (475 kB)
+Collecting prometheus-client>=0.20.0 (from orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading prometheus_client-0.26.0-py3-none-any.whl (64 kB)
+Collecting tensorstore>=0.1.84 (from orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading tensorstore-0.1.87-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (21.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 21.9/21.9 MB 20.8 MB/s  0:00:01
+Collecting aiofiles (from orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading aiofiles-25.1.0-py3-none-any.whl (14 kB)
+Collecting protobuf>=6.33.5 (from orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl (343 kB)
+Collecting humanize (from orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading humanize-4.17.0-py3-none-any.whl (133 kB)
+Collecting simplejson>=3.16.0 (from orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading simplejson-4.3.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (213 kB)
+Collecting psutil (from orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+Collecting uvloop (from orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading uvloop-0.23.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (4.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.5/4.5 MB 21.7 MB/s  0:00:00
+Collecting fsspec (from etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+Collecting zipp (from etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading zipp-4.1.2-py3-none-any.whl (10 kB)
+Collecting gcsfs>=2026.4.0 (from etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading gcsfs-2026.10.1-py3-none-any.whl (88 kB)
+Collecting aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0 (from gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading aiohttp-3.14.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.9/1.9 MB 21.0 MB/s  0:00:00
+Collecting decorator>4.1.2 (from gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading decorator-5.3.2-py3-none-any.whl (11 kB)
+Collecting google-auth-oauthlib (from gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading google_auth_oauthlib-1.5.0-py3-none-any.whl (20 kB)
+Collecting google-auth>=1.2 (from gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading google_auth-2.63.3-py3-none-any.whl (275 kB)
+Collecting google-cloud-storage-control (from gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading google_cloud_storage_control-1.17.0-py3-none-any.whl (115 kB)
+Collecting google-cloud-storage>=3.14.1 (from gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading google_cloud_storage-3.17.3-py3-none-any.whl (349 kB)
+Collecting requests (from gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Collecting aiohappyeyeballs>=2.5.0 (from aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+Collecting aiosignal>=1.4.0 (from aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Collecting attrs>=17.3.0 (from aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Collecting frozenlist>=1.1.1 (from aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading frozenlist-1.8.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (242 kB)
+Collecting multidict<8.0,>=4.5 (from aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading multidict-7.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (516 kB)
+Collecting propcache>=0.2.0 (from aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading propcache-0.5.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (250 kB)
+Collecting yarl<2.0,>=1.25.1 (from aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading yarl-1.25.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (117 kB)
+Collecting idna>=2.0 (from yarl<2.0,>=1.25.1->aiohttp!=4.0.0a0,!=4.0.0a1,>=3.9.0->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading idna-3.21-py3-none-any.whl (69 kB)
+Collecting pyasn1-modules>=0.2.1 (from google-auth>=1.2->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading pyasn1_modules-0.4.2-py3-none-any.whl (181 kB)
+Collecting cryptography>=38.0.3 (from google-auth>=1.2->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_28_x86_64.whl (4.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 22.1 MB/s  0:00:00
+Collecting cffi>=2.0.0 (from cryptography>=38.0.3->google-auth>=1.2->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=38.0.3->google-auth>=1.2->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading pycparser-3.12-py3-none-any.whl (62 kB)
+Collecting google-api-core<3.0.0,>=2.27.0 (from google-cloud-storage>=3.14.1->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading google_api_core-2.46.0-py3-none-any.whl (233 kB)
+Collecting google-cloud-core<3.0.0,>=2.4.2 (from google-cloud-storage>=3.14.1->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading google_cloud_core-2.9.0-py3-none-any.whl (36 kB)
+Collecting google-resumable-media<3.0.0,>=2.7.2 (from google-cloud-storage>=3.14.1->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading google_resumable_media-2.11.0-py3-none-any.whl (81 kB)
+Collecting google-crc32c<2.0.0,>=1.6.0 (from google-cloud-storage>=3.14.1->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading google_crc32c-1.9.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (38 kB)
+Collecting googleapis-common-protos<2.0.0,>=1.69.2 (from google-api-core<3.0.0,>=2.27.0->google-cloud-storage>=3.14.1->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading googleapis_common_protos-1.76.0-py3-none-any.whl (307 kB)
+Collecting proto-plus<2.0.0,>=1.26.1 (from google-api-core<3.0.0,>=2.27.0->google-cloud-storage>=3.14.1->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading proto_plus-1.29.0-py3-none-any.whl (50 kB)
+Collecting opentelemetry-api<2.0.0,>=1.44.0 (from google-api-core<3.0.0,>=2.27.0->google-cloud-storage>=3.14.1->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading opentelemetry_api-1.46.1-py3-none-any.whl (65 kB)
+Collecting charset_normalizer<4,>=2 (from requests->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+Collecting urllib3<3,>=1.26 (from requests->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+Collecting certifi>=2023.5.7 (from requests->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+Collecting pyasn1<0.7.0,>=0.6.1 (from pyasn1-modules>=0.2.1->google-auth>=1.2->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading pyasn1-0.6.5-py3-none-any.whl (84 kB)
+Collecting tzdata (from python-dateutil>=2.7->matplotlib->-r requirements.txt (line 8))
+  Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Collecting blinker>=1.9.0 (from flask->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+Collecting click>=8.1.3 (from flask->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading click-8.5.1-py3-none-any.whl (126 kB)
+Collecting itsdangerous>=2.2.0 (from flask->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+Collecting markupsafe>=2.1.1 (from flask->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Collecting werkzeug>=3.1.0 (from flask->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+INFO: pip is looking at multiple versions of flax to determine which version is compatible with other requirements. This could take a while.
+Collecting flax (from brax==0.13.0->-r requirements.txt (line 5))
+  Downloading flax-0.12.10-py3-none-any.whl (532 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 532.5/532.5 kB 16.4 MB/s  0:00:00
+  Downloading flax-0.12.9-py3-none-any.whl (532 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 532.1/532.1 kB 16.8 MB/s  0:00:00
+  Downloading flax-0.12.8-py3-none-any.whl (531 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 531.3/531.3 kB 15.9 MB/s  0:00:00
+  Downloading flax-0.12.7-py3-none-any.whl (525 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 525.1/525.1 kB 14.7 MB/s  0:00:00
+  Downloading flax-0.12.6-py3-none-any.whl (516 kB)
+  Downloading flax-0.12.5-py3-none-any.whl (503 kB)
+  Downloading flax-0.12.4-py3-none-any.whl (493 kB)
+Collecting numpy (from -r requirements.txt (line 7))
+  Downloading numpy-2.3.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.6/16.6 MB 18.7 MB/s  0:00:00
+INFO: pip is still looking at multiple versions of flax to determine which version is compatible with other requirements. This could take a while.
+Collecting flax (from brax==0.13.0->-r requirements.txt (line 5))
+  Downloading flax-0.12.3-py3-none-any.whl (490 kB)
+  Downloading flax-0.12.2-py3-none-any.whl (488 kB)
+  Downloading flax-0.12.1-py3-none-any.whl (488 kB)
+  Downloading flax-0.12.0-py3-none-any.whl (466 kB)
+Collecting rich>=11.1 (from flax->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading rich-15.0.0-py3-none-any.whl (310 kB)
+Collecting treescope>=0.1.7 (from flax->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading treescope-0.1.11-py3-none-any.whl (186 kB)
+Collecting markdown-it-py>=2.2.0 (from rich>=11.1->flax->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading markdown_it_py-4.3.0-py3-none-any.whl (96 kB)
+Collecting pygments<3.0.0,>=2.13.0 (from rich>=11.1->flax->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 19.7 MB/s  0:00:00
+Collecting mdurl~=0.1 (from markdown-it-py>=2.2.0->rich>=11.1->flax->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading mdurl-0.1.2-py3-none-any.whl (10.0 kB)
+Collecting requests-oauthlib>=0.7.0 (from google-auth-oauthlib->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading requests_oauthlib-2.0.0-py2.py3-none-any.whl (24 kB)
+Collecting oauthlib>=3.0.0 (from requests-oauthlib>=0.7.0->google-auth-oauthlib->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading oauthlib-4.0.1-py3-none-any.whl (161 kB)
+Collecting grpcio<2.0.0,>=1.59.0 (from google-cloud-storage-control->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading grpcio-1.86.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (7.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.4/7.4 MB 12.0 MB/s  0:00:00
+Collecting grpc-google-iam-v1<1.0.0,>=0.14.2 (from google-cloud-storage-control->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading grpc_google_iam_v1-0.14.6-py3-none-any.whl (33 kB)
+Collecting grpcio-status<2.0.0,>=1.59.0 (from google-api-core[grpc]<3.0.0,>=2.28.0->google-cloud-storage-control->gcsfs>=2026.4.0->etils[epath,epath-gcs,epy]>=1.15.0->orbax-checkpoint>=0.11.22->brax==0.13.0->-r requirements.txt (line 5))
+  Downloading grpcio_status-1.86.0-py3-none-any.whl (15 kB)
+Collecting ipython-pygments-lexers>=1.0.0 (from ipython->mediapy->-r requirements.txt (line 16))
+  Downloading ipython_pygments_lexers-1.2.0-py3-none-any.whl (8.7 kB)
+Collecting jedi>=0.18.2 (from ipython->mediapy->-r requirements.txt (line 16))
+  Downloading jedi-0.20.1-py2.py3-none-any.whl (4.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 20.4 MB/s  0:00:00
+Collecting matplotlib-inline>=0.1.6 (from ipython->mediapy->-r requirements.txt (line 16))
+  Downloading matplotlib_inline-0.2.2-py3-none-any.whl (9.5 kB)
+Collecting pexpect>4.6 (from ipython->mediapy->-r requirements.txt (line 16))
+  Downloading pexpect-4.9.0-py2.py3-none-any.whl (63 kB)
+Collecting prompt_toolkit<3.1.0,>=3.0.41 (from ipython->mediapy->-r requirements.txt (line 16))
+  Downloading prompt_toolkit-3.0.53-py3-none-any.whl (392 kB)
+Collecting stack_data>=0.6.0 (from ipython->mediapy->-r requirements.txt (line 16))
+  Downloading stack_data-0.6.3-py3-none-any.whl (24 kB)
+Collecting traitlets>=5.13.0 (from ipython->mediapy->-r requirements.txt (line 16))
+  Downloading traitlets-5.16.1-py3-none-any.whl (86 kB)
+Collecting wcwidth>=0.1.4 (from prompt_toolkit<3.1.0,>=3.0.41->ipython->mediapy->-r requirements.txt (line 16))
+  Downloading wcwidth-0.9.6-cp310-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (827 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 827.3/827.3 kB 19.9 MB/s  0:00:00
+Collecting parso<0.9.0,>=0.8.7 (from jedi>=0.18.2->ipython->mediapy->-r requirements.txt (line 16))
+  Downloading parso-0.8.7-py2.py3-none-any.whl (107 kB)
+Collecting ptyprocess>=0.5 (from pexpect>4.6->ipython->mediapy->-r requirements.txt (line 16))
+  Downloading ptyprocess-0.7.0-py2.py3-none-any.whl (13 kB)
+Collecting executing>=1.2.0 (from stack_data>=0.6.0->ipython->mediapy->-r requirements.txt (line 16))
+  Downloading executing-2.3.0-py3-none-any.whl (29 kB)
+Collecting asttokens>=2.1.0 (from stack_data>=0.6.0->ipython->mediapy->-r requirements.txt (line 16))
+  Downloading asttokens-3.0.2-py3-none-any.whl (28 kB)
+Collecting pure-eval (from stack_data>=0.6.0->ipython->mediapy->-r requirements.txt (line 16))
+  Downloading pure_eval-0.2.4-py3-none-any.whl (11 kB)
+Building wheels for collected packages: orbax, noise
+  Building wheel for orbax (pyproject.toml): started
+  Building wheel for orbax (pyproject.toml): finished with status 'done'
+  Created wheel for orbax: filename=orbax-0.1.9-py3-none-any.whl size=1536 sha256=78ed333f3f6cf60439b5d521b1f848df9f1cf9db39a0a9076ac2a6d38366a01c
+  Stored in directory: /home/stu/.cache/pip/wheels/b7/e3/83/27941d44abc5a4f6d83db480d0d1698b3bf41eecb8d3805916
+  Building wheel for noise (pyproject.toml): started
+  Building wheel for noise (pyproject.toml): finished with status 'done'
+  Created wheel for noise: filename=noise-1.2.2-cp312-cp312-linux_x86_64.whl size=30527 sha256=0fe8c6ca6e89fa9cff75acb798bed6ec65cb488f560e8721f243ef28bcaf1516
+  Stored in directory: /home/stu/.cache/pip/wheels/6e/10/ab/e74a9fe742751993c0a1c0c4a1306ef88db4cb62e87da4d5cc
+Successfully built orbax noise
+Installing collected packages: pyopengl, pure-eval, ptyprocess, noise, jax-cuda12-pjrt, glfw, zipp, wcwidth, uvloop, urllib3, tzdata, typing-extensions, traitlets, tqdm, simplejson, pyyaml, pyparsing, pygments, pycparser, pyasn1, psutil, protobuf, propcache, prometheus-client, pillow, pexpect, parso, opt_einsum, oauthlib, nvidia-nvjitlink-cu12, nvidia-nccl-cu12, nvidia-cuda-runtime-cu12, nvidia-cuda-nvrtc-cu12, nvidia-cuda-nvcc-cu12, nvidia-cuda-cupti-cu12, nvidia-cuda-cccl-cu12, numpy, multidict, msgpack, mdurl, markupsafe, lxml, kiwisolver, jax-cuda12-plugin, itsdangerous, idna, humanize, graphemeu, google-crc32c, fsspec, frozenlist, fonttools, executing, etils, decorator, cycler, click, charset_normalizer, certifi, blinker, attrs, asttokens, aiohappyeyeballs, aiofiles, absl-py, about-time, yarl, werkzeug, trimesh, treescope, tensorboardx, stack_data, scipy, requests, python-dateutil, pyasn1-modules, proto-plus, prompt_toolkit, opentelemetry-api, opencv-python, nvidia-nvshmem-cu12, nvidia-cusparse-cu12, nvidia-cufft-cu12, nvidia-cublas-cu12, ml_dtypes, ml-collections, matplotlib-inline, markdown-it-py, jinja2, jedi, ipython-pygments-lexers, grpcio, googleapis-common-protos, google-resumable-media, contourpy, cffi, alive-progress, aiosignal, tensorstore, rich, requests-oauthlib, nvidia-cusolver-cu12, nvidia-cudnn-cu12, matplotlib, jaxlib, ipython, grpcio-status, flask, cryptography, aiohttp, mujoco, mediapy, jax, grpc-google-iam-v1, google-auth, flask-cors, optax, mujoco-mjx, jaxopt, google-auth-oauthlib, google-api-core, google-cloud-core, google-cloud-storage-control, google-cloud-storage, gcsfs, orbax-checkpoint, orbax, flax, brax, playground
+
+Successfully installed about-time-4.2.1 absl-py-2.5.1 aiofiles-25.1.0 aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 alive-progress-3.3.0 asttokens-3.0.2 attrs-26.1.0 blinker-1.9.0 brax-0.13.0 certifi-2026.11.20 cffi-2.1.1 charset_normalizer-3.5.3 click-8.5.1 contourpy-1.4.0 cryptography-51.0.1 cycler-0.12.1 decorator-5.3.2 etils-1.15.0 executing-2.3.0 flask-3.1.3 flask-cors-6.0.5 flax-0.12.0 fonttools-4.69.1 frozenlist-1.8.0 fsspec-2026.9.0 gcsfs-2026.10.1 glfw-2.11.0 google-api-core-2.46.0 google-auth-2.63.3 google-auth-oauthlib-1.5.0 google-cloud-core-2.9.0 google-cloud-storage-3.17.3 google-cloud-storage-control-1.17.0 google-crc32c-1.9.1 google-resumable-media-2.11.0 googleapis-common-protos-1.76.0 graphemeu-0.7.2 grpc-google-iam-v1-0.14.6 grpcio-1.86.0 grpcio-status-1.86.0 humanize-4.17.0 idna-3.21 ipython-9.19.1 ipython-pygments-lexers-1.2.0 itsdangerous-2.2.0 jax-0.8.0 jax-cuda12-pjrt-0.8.0 jax-cuda12-plugin-0.8.0 jaxlib-0.8.0 jaxopt-0.8.5 jedi-0.20.1 jinja2-3.1.6 kiwisolver-1.5.1 lxml-6.2.1 markdown-it-py-4.3.0 markupsafe-3.0.4 matplotlib-3.11.2 matplotlib-inline-0.2.2 mdurl-0.1.2 mediapy-1.2.7 ml-collections-1.1.0 ml_dtypes-0.7.0 msgpack-1.2.4 mujoco-3.3.7 mujoco-mjx-3.3.7 multidict-7.2.1 noise-1.2.2 numpy-2.5.5 nvidia-cublas-cu12-12.9.3.13 nvidia-cuda-cccl-cu12-12.9.27 nvidia-cuda-cupti-cu12-12.9.79 nvidia-cuda-nvcc-cu12-12.9.86 nvidia-cuda-nvrtc-cu12-12.9.86 nvidia-cuda-runtime-cu12-12.9.79 nvidia-cudnn-cu12-9.29.0.40 nvidia-cufft-cu12-11.4.1.4 nvidia-cusolver-cu12-11.7.5.82 nvidia-cusparse-cu12-12.5.10.65 nvidia-nccl-cu12-2.32.7 nvidia-nvjitlink-cu12-12.9.86 nvidia-nvshmem-cu12-3.8.0 oauthlib-4.0.1 opencv-python-5.1.0.95 opentelemetry-api-1.46.1 opt_einsum-3.4.0 optax-0.2.9 orbax-0.1.9 orbax-checkpoint-0.12.13 parso-0.8.7 pexpect-4.9.0 pillow-13.0.0 playground-0.0.4 prometheus-client-0.26.0 prompt_toolkit-3.0.53 propcache-0.5.4 proto-plus-1.29.0 protobuf-7.36.2 psutil-7.2.2 ptyprocess-0.7.0 pure-eval-0.2.4 pyasn1-0.6.5 pyasn1-modules-0.4.2 pycparser-3.12 pygments-2.21.0 pyopengl-3.1.10 pyparsing-3.3.3 python-dateutil-4.0.0 pyyaml-6.0.4 requests-2.34.2 requests-oauthlib-2.0.0 rich-15.0.0 scipy-1.18.1 simplejson-4.3.0 stack_data-0.6.3 tensorboardx-2.6.5 tensorstore-0.1.87 tqdm-4.70.1 traitlets-5.16.1 treescope-0.1.11 trimesh-5.2.2 typing-extensions-4.16.0 tzdata-2026.6 urllib3-2.8.0 uvloop-0.23.0 wcwidth-0.9.6 werkzeug-3.1.9 yarl-1.25.1 zipp-4.1.2
+Tue Dec  8 22:37:37 2026       
++-----------------------------------------------------------------------------+
+| NVIDIA-SMI 525.147.05   Driver Version: 525.147.05   CUDA Version: 12.0     |
+|-------------------------------+----------------------+----------------------+
+| GPU  Name        Persistence-M| Bus-Id        Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp  Perf  Pwr:Usage/Cap|         Memory-Usage | GPU-Util  Compute M. |
+|                               |                      |               MIG M. |
+|===============================+======================+======================|
+|   0  NVIDIA A800-SXM...  On   | 00000000:20:00.0 Off |                    0 |
+| N/A   41C    P0   227W / 400W |  74093MiB / 81920MiB |     70%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   1  NVIDIA A800-SXM...  On   | 00000000:26:00.0 Off |                    0 |
+| N/A   50C    P0   285W / 400W |  71093MiB / 81920MiB |     86%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   2  NVIDIA A800-SXM...  On   | 00000000:50:00.0 Off |                    0 |
+| N/A   51C    P0   268W / 400W |  71931MiB / 81920MiB |     85%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   3  NVIDIA A800-SXM...  On   | 00000000:55:00.0 Off |                    0 |
+| N/A   42C    P0   247W / 400W |  60905MiB / 81920MiB |     67%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   4  NVIDIA A800-SXM...  On   | 00000000:8D:00.0 Off |                    0 |
+| N/A   28C    P0    66W / 400W |  51341MiB / 81920MiB |      0%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   5  NVIDIA A800-SXM...  On   | 00000000:92:00.0 Off |                    0 |
+| N/A   30C    P0    68W / 400W |  54075MiB / 81920MiB |      0%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   6  NVIDIA A800-SXM...  On   | 00000000:C9:00.0 Off |                    0 |
+| N/A   36C    P0    71W / 400W |  50125MiB / 81920MiB |      0%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+|   7  NVIDIA A800-SXM...  On   | 00000000:CF:00.0 Off |                    0 |
+| N/A   45C    P0   269W / 400W |  71833MiB / 81920MiB |     89%      Default |
+|                               |                      |             Disabled |
++-------------------------------+----------------------+----------------------+
+                                                                               
++-----------------------------------------------------------------------------+
+| Processes:                                                                  |
+|  GPU   GI   CI        PID   Type   Process name                  GPU Memory |
+|        ID   ID                                                   Usage      |
+|=============================================================================|
++-----------------------------------------------------------------------------+
+Checking that the installation succeeded:
+Installation successful.
+Failed to import warp: No module named 'warp'
+Failed to import mujoco_warp: No module named 'warp'
+mujoco_menagerie not found. Downloading...
+Cloning mujoco_menagerie:           | 0/? [00:00<?]Cloning mujoco_menagerie: ██████████| 100/100 [00:00<00:00]
+Error downloading mujoco_menagerie: Command '['git', 'clone']' returned non-zero exit status 128.
+Traceback (most recent call last):
+  File "/data/Neu/ZhangXingMing_2500963/Pgtt/phase_guided_terrain_traversal/training/train.py", line 74, in <module>
+    from mujoco_playground._src import wrapper
+  File "/data/Neu/ZhangXingMing_2500963/conda-envs/pgtt-mjx/lib/python3.12/site-packages/mujoco_playground/__init__.py", line 16, in <module>
+    from mujoco_playground._src import dm_control_suite
+  File "/data/Neu/ZhangXingMing_2500963/conda-envs/pgtt-mjx/lib/python3.12/site-packages/mujoco_playground/_src/dm_control_suite/__init__.py", line 22, in <module>
+    from mujoco_playground._src import mjx_env
+  File "/data/Neu/ZhangXingMing_2500963/conda-envs/pgtt-mjx/lib/python3.12/site-packages/mujoco_playground/_src/mjx_env.py", line 111, in <module>
+    ensure_menagerie_exists()  # Ensure menagerie exists when module is imported.
+    ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/Neu/ZhangXingMing_2500963/conda-envs/pgtt-mjx/lib/python3.12/site-packages/mujoco_playground/_src/mjx_env.py", line 100, in ensure_menagerie_exists
+    _clone_with_progress(
+  File "/data/Neu/ZhangXingMing_2500963/conda-envs/pgtt-mjx/lib/python3.12/site-packages/mujoco_playground/_src/mjx_env.py", line 79, in _clone_with_progress
+    raise subprocess.CalledProcessError(process.returncode, ["git", "clone"])
+subprocess.CalledProcessError: Command '['git', 'clone']' returned non-zero exit status 128.
