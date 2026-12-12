@@ -1,0 +1,12 @@
+heightmap_node:
+  ros__parameters:
+    input: /filtered_elevation_map
+    output: /elevation_heightmap
+    layer: output
+    max_age_s: 0.20
+    support_radius: 0.13
+    edge_m: 0.045
+    num_heightscans: 11
+    num_widthscans: 9
+    dist_x: 0.1
+    dist_y: 0.1

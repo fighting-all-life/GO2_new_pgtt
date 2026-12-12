@@ -1,0 +1,8 @@
+# Python 3.11. Unitree SDK2 and ROS 2 are separate system integrations.
+numpy==2.4.6
+torch==2.9.0
+scipy==1.17.1
+mujoco==3.5.0
+Pillow==13.0.0
+imageio-ffmpeg==0.6.0
+PyYAML==6.0.3

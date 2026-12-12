@@ -1,0 +1,30 @@
+/**:
+  ros__parameters:
+    inputs: ['ground_truth_cloud']
+    ground_truth_cloud: # A name to identify the input source
+      type: pointcloud # Supported types: pointcloud
+      topic: /utlidar/cloud_deskewed
+      queue_size: 1
+      publish_on_update: true # Whether to publish the elevation map after a callback from this source.
+      sensor_processor:
+        type: laser
+        ignore_points_above: 0.4
+        # Initial noise model in metres; calibrate against stationary returns.
+        min_radius: 0.012
+        beam_constant: 0.012
+    fuse_on_cloud: true
+    max_pose_age: 0.10
+    stair_fusion:
+      enabled: true  # Use stair_fusion:=false to disable the Go2 stair filter.
+      noise_floor: 0.012
+      variance_rate: 0.00010
+      memory_s: 2.0
+      edge_m: 0.045
+      drift_limit_m: 0.008
+    map_frame_id: "odom"
+    robot_base_frame_id: "base_link"
+    robot_pose_with_covariance_topic: "/utlidar/robot_odom"
+    track_point_frame_id: "base_link"
+    track_point_x: 0.0
+    track_point_y: 0.0
+    track_point_z: 0.0
